@@ -1,0 +1,1 @@
+# ai-talent-daily-report
